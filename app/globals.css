@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #2DBD8F;
+  --color-primary-dark: #1A9B73;
+  --color-secondary: #F7941D;
+  --color-dark: #0F2A37;
+  --color-dark-2: #1B3A4B;
+  --color-light: #F0FBF7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #374151;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: var(--color-primary); border-radius: 3px; }
+
+/* Utility classes */
+.section-badge {
+  @apply inline-block text-sm font-semibold text-primary bg-green-50 px-4 py-1.5 rounded-full mb-4 tracking-wide;
+}
+
+.section-title {
+  @apply font-heading font-bold text-3xl md:text-4xl text-gray-900 leading-tight;
+}
+
+.section-desc {
+  @apply text-gray-500 leading-relaxed mt-4;
+}
+
+.btn-primary {
+  @apply inline-flex items-center gap-2 bg-secondary text-white font-semibold px-6 py-3 rounded-full hover:bg-orange-500 transition-all duration-300 shadow-lg hover:shadow-orange-200 hover:-translate-y-0.5;
+}
+
+.btn-outline {
+  @apply inline-flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded-full hover:bg-white hover:text-primary transition-all duration-300;
+}
+
+/* Reveal animation base state (used by GSAP) */
+.gsap-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.gsap-reveal-left {
+  opacity: 0;
+  transform: translateX(-40px);
+}
+
+.gsap-reveal-right {
+  opacity: 0;
+  transform: translateX(40px);
+}
