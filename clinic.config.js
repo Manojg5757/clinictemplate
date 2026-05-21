@@ -10,7 +10,7 @@
 export const clinicConfig = {
 
   // ── Branding ────────────────────────────────────────────────
-  name: 'BhaktiVedanta',
+  name: 'Medtech',
   tagline: 'Best and Affordable Healthcare',
   description: 'Providing quality healthcare services with compassion and expertise since 2008.',
 
@@ -52,8 +52,8 @@ export const clinicConfig = {
   features: [
     {
       icon: 'tooth',
-      title: 'Best Care',
-      description: 'Best Care for your body and soul with our expert medical team.',
+      title: 'Dental Care',
+      description: 'Complete dental care services for your entire family.',
       color: '#2DBD8F',
     },
     {
